@@ -837,7 +837,7 @@ const projectsData = {
     },
 
     architecture: {
-      image: "/Resources/images/terraform-iac-architecture.jpg",
+      image: "/Resources/images/image_fe3b48a7.png",
       description: "Requests hit an Application Load Balancer in public subnets across two Availability Zones. The ALB forwards traffic to EC2 instances in an Auto Scaling Group, which replaces failed instances automatically. RDS PostgreSQL is in private subnets and is only reachable from the EC2 security group. All resources are defined in reusable Terraform modules and deployed through a GitHub Actions pipeline that uses OIDC. No AWS credentials are stored anywhere in the pipeline."
     },
 
